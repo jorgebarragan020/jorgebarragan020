@@ -29,7 +29,7 @@ where I approve pull requests, coordinate releases across four environments and 
 
 ### Portfolio
 
-Case studies (architecture, decisions and results; client code stays private) → **[portfolio](https://github.com/jorgebarragan020/portfolio)**
+Case studies (architecture, decisions and results; client code stays private) → **[jorgebarragan020.github.io/portfolio](https://jorgebarragan020.github.io/portfolio/)** · [repo](https://github.com/jorgebarragan020/portfolio)
 
 - **Docum (SGDEA)** — enterprise document & records management on GKE
 - **ACTIA** — desktop app that turns meeting recordings into formal minutes with local speech-to-text
